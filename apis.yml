@@ -1,0 +1,30 @@
+aid: paymos-io
+name: Paymos
+description: 'Paymos is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/paymos-io/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-06'
+modified: '2026-12-06'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://paymos.io
+- type: Documentation
+  url: https://paymos.io/docs/overview
+x-submission-notes: 'Paymos REST API (base https://api.paymos.io, HMAC-SHA256 auth) for B2B stablecoin
+  payments across 13 networks (USDT, USDC, USD1, DAI, XAUT). Machine-readable docs & agent artifacts:
+  llms.txt: https://paymos.io/llms.txt | Full docs markdown corpus: https://paymos.io/llms-full.txt |
+  MCP server (@paymo'
+x-submission-probe: 2026-12-06 root 200 355829, invented path 404, docs 200
